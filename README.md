@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# with-sublime
-Sublime Text support for the With programming language (syntax highlighting, snippets, build system, and LSP integration)
-=======
 # LSP-with
 
 Sublime Text support for the [With programming language](https://github.com/withlang-dev/with).
@@ -75,4 +71,3 @@ Open `tests/syntax/syntax_test_with.with` and choose
 Plain `Ctrl+B` selects the With build system instead, which tries to compile
 the fixture as a program. The fixture is intentionally full of fragments and
 unclosed strings, so the compiler errors it prints are not test failures.
->>>>>>> 70fe226 (feat: add Sublime Text LSP integration (LSP-with/with-sublime))
